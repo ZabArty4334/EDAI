@@ -1,0 +1,7 @@
+Actividad
+1. ¿Qué diferencia observaron entre los valores iniciales con malloc y calloc?
+Malloc reserva memoria y no se inicializa, si no que tiene valores basura que ya estaban en esas pocisiones de la memoria y calloc igual reserva memoria y se inicializa en 0 para todas las pocisiones del arreglo.
+2. ¿Qué sucede si en realloc piden un tamaño más grande que el original? ¿y qué pasa si es más pequeño?
+Se expande y los valores anteriores se conservan, si es mas pequenio se reduce y los valores que exceden el nuevo tamanio se pierden.
+3. ¿Qué pasa si olvidan llamar a free?
+Ocurren fugas de memoria, lo cual puede provocar que el programa consuma mas memoria, al no liberar la memoria reservada.
